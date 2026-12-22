@@ -5,7 +5,7 @@
  *  Projek Apps Script BARU (standalone) di script.google.com, dimiliki akaun JoC.
  *  Menyimpan: Nama, Jenis (Pelajar/Staf), No Matrik, No Staf, No IC  -> Google Sheets
  *             Lampiran tiket                                          -> Google Drive
- *  Hanya pelayan etiketjoc.site boleh memanggilnya (tandatangan HMAC + nonce).
+ *  Hanya pelayan example.com boleh memanggilnya (tandatangan HMAC + nonce).
  *
  *  PEMASANGAN
  *   1. Tampal fail ini, Simpan.

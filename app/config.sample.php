@@ -31,7 +31,7 @@ return [
     // Emel TIDAK dihantar di localhost — ditulis ke fail ini (termasuk kod OTP log masuk pelajar).
     'smtp' => [
         'host' => '', 'port' => 465, 'secure' => 'ssl', 'user' => '', 'pass' => '',
-        'from' => 'noreply@etiketjoc.local', 'from_name' => 'eTiket - DEMO',
+        'from' => 'noreply@etiket.local', 'from_name' => 'eTiket - DEMO',
     ],
     'mail_log' => __DIR__ . '/zz-emel-demo.log',
 
